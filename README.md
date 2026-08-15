@@ -1,7 +1,7 @@
 # Gustavo Selistre
 **Fullstack Developer & PM · AI Products · Remote**
 
-Fullstack developer with 2+ years building real products in production — solo. Currently developing a travel platform with 20k users, shipping features across backend, mobile, and cloud infrastructure. Also building [secretaria-ia-saas](https://github.com/gustavoselistre/secretaria-ia-saas), a WhatsApp AI agent with RAG architecture using Gemini and pgvector.
+Fullstack developer with 3+ years building real products in production — solo. Currently developing a travel platform with 20k users, shipping features across backend, mobile, and cloud infrastructure. Also building [secretaria-ia-saas](https://github.com/gustavoselistre/secretaria-ia-saas), a WhatsApp AI agent with RAG architecture using Gemini and pgvector.
 
 ### Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
